@@ -57,15 +57,15 @@ Ao editar conteúdo, mantenha as duas traduções equivalentes. O posicionamento
 
 ## Currículo
 
-O currículo da versão anterior do projeto foi restaurado em `public/files/resume.pdf` e está disponível na rota `/files/resume.pdf`.
+Há um currículo por idioma: `public/files/resume-pt.pdf` em português e `public/files/resume.pdf` em inglês.
 
 Para atualizar o currículo:
 
-1. Coloque o arquivo em `public/files/resume.pdf` ou valide uma URL pública existente.
-2. Defina `resumeUrl` em `src/content/portfolio.ts` para `/files/resume.pdf` ou a URL validada.
+1. Substitua o arquivo do idioma em `public/files/` ou valide uma URL pública existente.
+2. Se o caminho mudar, atualize o idioma correspondente em `resumeUrls`, em `src/content/portfolio.ts`.
 3. Confira o download no navegador e revise os dados pessoais antes da publicação.
 
-O link aparece no topo nos dois idiomas, configurado por `resumeUrl` em `src/content/portfolio.ts`. Não há formulário ou backend de contato.
+O link aparece no topo e abre o currículo no idioma da página, configurado por `resumeUrls` em `src/content/portfolio.ts`. Não há formulário ou backend de contato.
 
 ## Metadados e publicação
 

@@ -7,7 +7,7 @@ export const portfolio = {
   email: "guilhermemorais.dev@gmail.com",
   github: "https://github.com/guilhermemoraisz",
   linkedin: "https://www.linkedin.com/in/guilhermemoraisz/",
-  resumeUrl: "/files/resume.pdf" as string | undefined,
+  resumeUrls: { pt: "/files/resume-pt.pdf", en: "/files/resume.pdf" } as Partial<Record<Locale, string>>,
   periods: {
     cit: { start: "2026-04" as YearMonth },
     screenNetwork: { start: "2018-01" as YearMonth, end: "2019-01" as YearMonth },

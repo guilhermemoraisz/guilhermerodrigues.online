@@ -27,7 +27,7 @@ export function PortfolioPage({ locale, messages, data = portfolio }: { locale: 
         </div>
       </header>
       <main id="main" tabIndex={-1} className="outline-none">
-        <Hero messages={messages} data={data} />
+        <Hero messages={messages} data={data} locale={locale} />
         <ExperienceSection messages={messages} data={data} locale={locale} />
         <EducationSection messages={messages} data={data} locale={locale} />
         <ContactSection messages={messages} data={data} />

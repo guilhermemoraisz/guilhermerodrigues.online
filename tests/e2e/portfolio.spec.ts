@@ -13,8 +13,18 @@ test("shows real experience, separate education and correct contact links", asyn
   await expect(page.getByRole("link", { name: /GitHub/ })).toHaveAttribute("href", "https://github.com/guilhermemoraisz");
   await expect(page.getByRole("link", { name: /LinkedIn/ })).toHaveAttribute("href", "https://www.linkedin.com/in/guilhermemoraisz/");
   await expect(page.getByRole("link", { name: "guilhermemorais.dev@gmail.com" })).toHaveAttribute("href", "mailto:guilhermemorais.dev@gmail.com");
-  await expect(page.getByRole("link", { name: /Currículo/ })).toHaveCount(0);
+  await expect(page.getByRole("link", { name: /Currículo/ })).toHaveAttribute("href", "/files/resume-pt.pdf");
   await expect(page.locator("form, select, img")).toHaveCount(0);
+});
+
+test("serves the resume in the page language", async ({ page, request }) => {
+  for (const [locale, label, url] of [["pt", /Currículo/, "/files/resume-pt.pdf"], ["en", /Resume/, "/files/resume.pdf"]] as const) {
+    await page.goto(`/${locale}`);
+    await expect(page.getByRole("link", { name: label })).toHaveAttribute("href", url);
+    const response = await request.get(url);
+    expect(response.status()).toBe(200);
+    expect(response.headers()["content-type"]).toContain("application/pdf");
+  }
 });
 
 test("keyboard skip link, section navigation and reduced motion work", async ({ page }) => {

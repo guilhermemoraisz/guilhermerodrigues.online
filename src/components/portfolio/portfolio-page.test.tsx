@@ -22,15 +22,19 @@ describe("PortfolioPage", () => {
     expect(screen.queryByRole("form")).not.toBeInTheDocument();
     expect(screen.queryByRole("combobox")).not.toBeInTheDocument();
   });
-  it("renders confirmed contacts and the restored resume", () => {
+  it("renders confirmed contacts and the English resume", () => {
     render(<PortfolioPage locale="en" messages={en} />);
     expect(screen.getByRole("link", { name: /GitHub/ })).toHaveAttribute("href", portfolio.github);
     expect(screen.getByRole("link", { name: /LinkedIn/ })).toHaveAttribute("href", portfolio.linkedin);
     expect(screen.getByRole("link", { name: portfolio.email })).toHaveAttribute("href", `mailto:${portfolio.email}`);
     expect(screen.getByRole("link", { name: /Resume/ })).toHaveAttribute("href", "/files/resume.pdf");
   });
+  it("links the Portuguese resume on the Portuguese page", () => {
+    render(<PortfolioPage locale="pt" messages={pt} />);
+    expect(screen.getByRole("link", { name: /Currículo/ })).toHaveAttribute("href", "/files/resume-pt.pdf");
+  });
   it("hides the resume when none is configured", () => {
-    render(<PortfolioPage locale="en" messages={en} data={{ ...portfolio, resumeUrl: undefined }} />);
+    render(<PortfolioPage locale="en" messages={en} data={{ ...portfolio, resumeUrls: {} }} />);
     expect(screen.queryByRole("link", { name: /Resume/ })).not.toBeInTheDocument();
   });
 });
