@@ -3,7 +3,7 @@ import type { Messages } from "./types";
 export const en: Messages = {
   navigation: { skip: "Skip to content", experience: "Experience", education: "Education", contact: "Contact", home: "Home" },
   hero: {
-    role: "Full Stack Developer",
+    role: "Software Engineer",
     intro: "Interfaces, APIs, and everything in between.",
     summary: "Currently at CI&T, contributing to a project for a client in the automotive industry. I enjoy understanding the problem, building with a team, and looking after the details that make software work well.",
     resume: "Resume",
@@ -11,7 +11,7 @@ export const en: Messages = {
   experience: {
     title: "Experience", present: "Present",
     cit: {
-      role: "Software Engineering Intern",
+      role: "Software Engineering",
       automotiveClient: {
         title: "Evolving an application in the automotive industry",
         paragraphs: [
@@ -43,7 +43,7 @@ export const en: Messages = {
   },
   theme: { light: "Switch to light theme", dark: "Switch to dark theme", loading: "Loading theme preference" },
   metadata: {
-    title: "Guilherme Rodrigues — Full Stack Developer",
-    description: "Full stack developer and Software Engineering Intern at CI&T, contributing to a project for a client in the automotive industry. Experience, education, and contact.",
+    title: "Guilherme Rodrigues — Software Engineer",
+    description: "Software engineer working in Software Engineering at CI&T, on a project for a client in the automotive industry. Experience, education, and contact.",
   },
 };

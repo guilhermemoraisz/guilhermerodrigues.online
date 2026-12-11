@@ -23,11 +23,11 @@ describe("portfolio content", () => {
     expect(JSON.stringify(pt)).not.toContain('""');
     expect(JSON.stringify(en)).not.toContain('""');
   });
-  it("distinguishes full stack positioning from the actual internship", () => {
-    expect(pt.hero.role).toBe("Desenvolvedor Full Stack");
-    expect(en.hero.role).toBe("Full Stack Developer");
-    expect(pt.experience.cit.role).toContain("Estagiário");
-    expect(en.experience.cit.role).toContain("Intern");
+  it("presents software engineer positioning and only the area of work at CI&T", () => {
+    expect(pt.hero.role).toBe("Software Engineer");
+    expect(en.hero.role).toBe("Software Engineer");
+    expect(pt.experience.cit.role).toBe("Engenharia de Software");
+    expect(en.experience.cit.role).toBe("Software Engineering");
     expect(pt.experience.screenNetwork.kind).toBe("Trabalho remunerado");
     expect(pt.education.course).toBe("Análise e Desenvolvimento de Sistemas");
     expect(pt.education.expected).toContain("meados de 2027");

@@ -4,8 +4,8 @@ import { expect, test } from "@playwright/test";
 test("shows real experience, separate education and correct contact links", async ({ page }) => {
   await page.goto("/pt");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("GuilhermeRodrigues.");
-  await expect(page.getByText("Desenvolvedor Full Stack", { exact: true })).toBeVisible();
-  await expect(page.getByText("Estagiário de Engenharia de Software", { exact: true })).toBeVisible();
+  await expect(page.getByText("Software Engineer", { exact: true })).toBeVisible();
+  await expect(page.getByText("Engenharia de Software", { exact: true })).toBeVisible();
   await expect(page.getByRole("heading", { name: "CI&T", exact: true })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Screen Network", exact: true })).toBeVisible();
   await expect(page.getByRole("region", { name: /Formação/ })).toContainText("Análise e Desenvolvimento de Sistemas");

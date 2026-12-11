@@ -3,7 +3,7 @@ import type { Messages } from "./types";
 export const pt: Messages = {
   navigation: { skip: "Pular para o conteúdo", experience: "Experiência", education: "Formação", contact: "Contato", home: "Início" },
   hero: {
-    role: "Desenvolvedor Full Stack",
+    role: "Software Engineer",
     intro: "Entre interfaces, APIs e o que conecta tudo isso.",
     summary: "Atualmente na CI&T, contribuindo em um projeto para um cliente do setor automotivo. Gosto de entender o problema, construir em equipe e cuidar dos detalhes que fazem o software funcionar bem.",
     resume: "Currículo",
@@ -11,7 +11,7 @@ export const pt: Messages = {
   experience: {
     title: "Experiência", present: "Atual",
     cit: {
-      role: "Estagiário de Engenharia de Software",
+      role: "Engenharia de Software",
       automotiveClient: {
         title: "Evoluindo uma aplicação no setor automotivo",
         paragraphs: [
@@ -43,7 +43,7 @@ export const pt: Messages = {
   },
   theme: { light: "Ativar tema claro", dark: "Ativar tema escuro", loading: "Carregando preferência de tema" },
   metadata: {
-    title: "Guilherme Rodrigues — Desenvolvedor Full Stack",
-    description: "Desenvolvedor full stack e estagiário de Engenharia de Software na CI&T, contribuindo em um projeto para um cliente do setor automotivo. Experiência, formação e contato.",
+    title: "Guilherme Rodrigues — Software Engineer",
+    description: "Software Engineer atuando em Engenharia de Software na CI&T, em um projeto para um cliente do setor automotivo. Experiência, formação e contato.",
   },
 };

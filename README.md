@@ -1,6 +1,6 @@
 # Guilherme Rodrigues — Portfolio
 
-Portfólio full stack de página única, com Next.js App Router, React, TypeScript, Tailwind CSS e shadcn/ui. Design editorial monocromático com Geist Mono nos títulos e Geist Sans no texto.
+Portfólio de página única, com Next.js App Router, React, TypeScript, Tailwind CSS e shadcn/ui. Design editorial monocromático com Geist Mono nos títulos e Geist Sans no texto.
 
 ## Desenvolvimento local
 
@@ -53,7 +53,7 @@ A primeira visita segue a preferência de tema do sistema. O botão no cabeçalh
 - `src/components/ui/button.tsx`: componente gerado pelo CLI shadcn/ui, usando o utilitário local `cn` e Radix Slot.
 - `src/app/globals.css`: tokens dos dois temas, tipografia e espaçamentos.
 
-Ao editar conteúdo, mantenha as duas traduções equivalentes. O posicionamento é full stack, mas o cargo de estágio na CI&T deve continuar explícito. Não publique métricas, imagens, código interno ou garantias de segurança sem confirmação.
+Ao editar conteúdo, mantenha as duas traduções equivalentes. O posicionamento é Software Engineer. Na CI&T, descreva a área de atuação sem atribuir cargo formal não confirmado. Não publique métricas, imagens, código interno ou garantias de segurança sem confirmação.
 
 ## Currículo
 

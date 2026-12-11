@@ -8,7 +8,7 @@ import { PortfolioPage } from "./portfolio-page";
 vi.mock("next-themes", () => ({ useTheme: () => ({ resolvedTheme: "light", setTheme: vi.fn() }) }));
 
 describe("PortfolioPage", () => {
-  it("presents the full stack role, actual internship and education as separate sections", () => {
+  it("presents the professional title, area of work at CI&T and education as separate sections", () => {
     render(<PortfolioPage locale="pt" messages={pt} />);
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("GuilhermeRodrigues");

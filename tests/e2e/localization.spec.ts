@@ -30,14 +30,14 @@ test.describe("browser localization", () => {
     await page.goto("/en");
     await expect(page).toHaveURL(/\/en$/);
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
-    await expect(page).toHaveTitle("Guilherme Rodrigues — Full Stack Developer");
-    await expect(page.getByText("Full Stack Developer", { exact: true })).toBeVisible();
+    await expect(page).toHaveTitle("Guilherme Rodrigues — Software Engineer");
+    await expect(page.getByText("Software Engineer", { exact: true })).toBeVisible();
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://www.guilhermerodrigues.online/en");
     await expect(page.locator('link[hreflang="pt"]')).toHaveAttribute("href", "https://www.guilhermerodrigues.online/pt");
     await page.goto("/pt");
     await expect(page.locator("html")).toHaveAttribute("lang", "pt");
-    await expect(page).toHaveTitle("Guilherme Rodrigues — Desenvolvedor Full Stack");
-    await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", /estagiário/);
+    await expect(page).toHaveTitle("Guilherme Rodrigues — Software Engineer");
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", /Software Engineer atuando em Engenharia de Software na CI&T/);
     await context.close();
 
     for (const [alias, destination] of [["/en-us", "/en"], ["/pt-br", "/pt"]]) {
